@@ -1,0 +1,11 @@
+model,rail_hole_thread,d3_mm,d4_mm,h_mm,E_mm,F_mm,rail_bolt
+LWL 1…Y,M1.4 through,,,,3,6,"M1×L or M1.4×L, not appended"
+LWL 1,,,,,,,no rail mounting holes
+LWL 2,M1 through,,,,4,8,"M1×L, not appended"
+LWLC 3,M1.6 through,,,,5,10,"M1.6×L, not appended"
+LWL 3,M1.6 through,,,,5,10,"M1.6×L, not appended"
+LWLF 4,,1.8,2.8,0.75,5,10,cross-recessed head M1.6×5
+LWLFC 6,,2.4,4,1.5,7.5,10,cross-recessed head M2×4
+LWLFC 6…N,M3 through,,,,7.5,10,"M3 through, not appended"
+LWLF 6,,2.4,4,1.5,7.5,15,cross-recessed head M2×4
+LWLF 6…N,M3 through,,,,7.5,15,"M3 through, not appended"
