@@ -1,0 +1,5 @@
+screw,tightening_torque_Nm,note
+M1,0.04,A2-70 stainless; use 70-80% of the value on LWL 1
+M1.4,0.1,A2-70 stainless
+M1.6,0.15,A2-70 stainless
+M2,0.31,A2-70 stainless
