@@ -1,0 +1,11 @@
+model,C_dynamic_N,C0_static_N,T0_preload_Nm,TX1_Nm,TX2_Nm,TY1_Nm,TY2_Nm,preload_class
+LWL 1…Y,66.8,113,0.06,0.07,0.47,0.09,0.56,"T0 only (clearance, zero or minimum)"
+LWL 1,66.8,113,0.06,0.07,0.47,0.09,0.56,"T0 only (clearance, zero or minimum)"
+LWL 2,211,381,0.42,0.54,2.9,0.64,3.4,"T0 only (clearance, zero or minimum)"
+LWLC 3,251,361,0.58,0.39,2.9,0.47,3.4,"T0 only (clearance, zero or minimum)"
+LWL 3,353,587,0.94,0.98,5.9,1.2,7.0,"T0 only (clearance, zero or minimum)"
+LWLF 4,390,677,1.4,1.3,7.1,1.5,8.4,"T0 only (clearance, zero or minimum)"
+LWLFC 6,334,542,1.7,0.84,5.1,1.0,6.1,"T0 only (clearance, zero or minimum)"
+LWLFC 6…N,334,542,1.7,0.84,5.1,1.0,6.1,"T0 only (clearance, zero or minimum)"
+LWLF 6,443,813,2.5,1.8,9.9,2.2,11.8,"T0 only (clearance, zero or minimum)"
+LWLF 6…N,443,813,2.5,1.8,9.9,2.2,11.8,"T0 only (clearance, zero or minimum)"
