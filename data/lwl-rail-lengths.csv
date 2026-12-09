@@ -1,0 +1,7 @@
+model,standard_lengths_mm,max_length_mm
+LWL 1…Y,18 (3 holes); 30 (5); 42 (7),102
+LWL 1,18 (no holes); 30 (no holes); 42 (no holes),102
+LWL 2,32 (4); 40 (5); 56 (7); 80 (10),104 (up to 200 on request)
+LWL 3,30 (3); 40 (4); 60 (6); 80 (8); 100 (10),150 (up to 300 on request)
+LWLF 4,40 (4); 60 (6); 70 (7); 80 (8); 100 (10),180 (up to 300 on request)
+LWLF 6,60 (4); 90 (6); 105 (7); 120 (8); 150 (10),240 (up to 300 on request)
